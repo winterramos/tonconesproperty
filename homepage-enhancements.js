@@ -53,7 +53,7 @@
     const gallery=document.querySelector('#detailContent .gallery');
     if(!gallery)return;
     const detailHero=document.querySelector('#detailContent .detailhero img');
-    if(detailHero)detailHero.src=images[0];
+    if(detailHero&&code.toUpperCase()!=='FRT-4')detailHero.src=images[0];
     gallery.classList.toggle('onephoto',images.length===1);
     gallery.innerHTML=images.map((src,index)=>`<img loading="${index?'lazy':'eager'}" src="${src}" alt="${code} property photo ${index+1}">`).join('');
     const note=document.querySelector('#detailContent .gallery-note');
@@ -63,6 +63,7 @@
     if(!window.DT_GALLERIES)return;
     document.querySelectorAll('.card').forEach(card=>{
       const code=(card.querySelector('.sub')?.textContent||'').match(/([A-Z]{3}-[^ ·]+)/)?.[1];
+      if(code==='FRT-4')return;
       const image=code==='GHT-1'?'/assets/listings/ght-1/57.webp':code&&window.DT_GALLERIES[code.toLowerCase()]?.[0];
       const target=card.querySelector('.pic img');
       if(image&&target)target.src=image;
