@@ -1,0 +1,163 @@
+{
+  "note": "DRAFT ONLY. Do not add to live index or sitemap until all 18 original WebP photos are uploaded and verified; remove noindex on publication. Duplicate hero IMG_2737(1).webp omitted.",
+  "card": {
+    "code": "SBC-1",
+    "category": "Playa Saladita",
+    "area": "Playa Saladita",
+    "title": "Beautiful Oceanfront Condo in La Saladita",
+    "price": "$575,000 USD",
+    "image": "/assets/listings/sbc-1/01.webp",
+    "description": "A beautiful two-bedroom, two-bathroom oceanfront condominium in an Enrique Zozaya development, with panoramic Pacific Ocean views. Open-plan living and kitchen areas connect to a covered terrace with a plunge pool and barbecue area. Approximately a five-minute paddle to La Saladita's main surf break, this is an amazing opportunity to enjoy the coastal lifestyle.",
+    "highlights": [
+      "2 bedrooms",
+      "2 bathrooms",
+      "Ocean views",
+      "Plunge pool",
+      "Approx. 5-minute paddle to main break"
+    ],
+    "status": "NEW LISTING",
+    "gallery": [
+      "/assets/listings/sbc-1/01.webp",
+      "/assets/listings/sbc-1/02.webp",
+      "/assets/listings/sbc-1/03.webp",
+      "/assets/listings/sbc-1/04.webp",
+      "/assets/listings/sbc-1/05.webp",
+      "/assets/listings/sbc-1/06.webp",
+      "/assets/listings/sbc-1/07.webp",
+      "/assets/listings/sbc-1/08.webp",
+      "/assets/listings/sbc-1/09.webp",
+      "/assets/listings/sbc-1/10.webp",
+      "/assets/listings/sbc-1/11.webp",
+      "/assets/listings/sbc-1/12.webp",
+      "/assets/listings/sbc-1/13.webp",
+      "/assets/listings/sbc-1/14.webp",
+      "/assets/listings/sbc-1/15.webp",
+      "/assets/listings/sbc-1/16.webp",
+      "/assets/listings/sbc-1/17.webp",
+      "/assets/listings/sbc-1/18.webp"
+    ]
+  },
+  "cardEs": {
+    "detailQuery": "?lang=es",
+    "title": "Hermoso condominio frente al mar en La Saladita",
+    "description": "Hermoso condominio frente al mar de dos recámaras y dos baños en un desarrollo de Enrique Zozaya, con vistas panorámicas al océano Pacífico. La sala y la cocina de concepto abierto se conectan con una terraza cubierta con alberca pequeña y área de asador. A aproximadamente cinco minutos remando de la rompiente principal de La Saladita, es una excelente oportunidad para disfrutar de la vida junto al mar.",
+    "highlights": [
+      "2 recámaras",
+      "2 baños",
+      "Vistas al mar",
+      "Alberca pequeña",
+      "Aprox. 5 minutos remando a la rompiente principal"
+    ],
+    "status": "NUEVA PROPIEDAD"
+  },
+  "photos": [
+    {
+      "original": "IMG_2737.webp",
+      "path": "/assets/listings/sbc-1/01.webp",
+      "en": "Living area with ocean view",
+      "es": "Sala con vista al mar"
+    },
+    {
+      "original": "IMG_2736.webp",
+      "path": "/assets/listings/sbc-1/02.webp",
+      "en": "Kitchen with ocean view",
+      "es": "Cocina con vista al mar"
+    },
+    {
+      "original": "IMG_2739.webp",
+      "path": "/assets/listings/sbc-1/03.webp",
+      "en": "Open kitchen",
+      "es": "Cocina abierta"
+    },
+    {
+      "original": "IMG_2740 2.webp",
+      "path": "/assets/listings/sbc-1/04.webp",
+      "en": "Living room",
+      "es": "Sala"
+    },
+    {
+      "original": "IMG_2741.webp",
+      "path": "/assets/listings/sbc-1/05.webp",
+      "en": "Oceanfront terrace",
+      "es": "Terraza frente al mar"
+    },
+    {
+      "original": "IMG_2745 2.webp",
+      "path": "/assets/listings/sbc-1/06.webp",
+      "en": "Plunge pool and terrace",
+      "es": "Alberca pequeña y terraza"
+    },
+    {
+      "original": "IMG_2748.webp",
+      "path": "/assets/listings/sbc-1/07.webp",
+      "en": "Main bedroom",
+      "es": "Recámara principal"
+    },
+    {
+      "original": "IMG_2749.webp",
+      "path": "/assets/listings/sbc-1/08.webp",
+      "en": "Main bedroom with terrace view",
+      "es": "Recámara principal con vista a la terraza"
+    },
+    {
+      "original": "IMG_2755.webp",
+      "path": "/assets/listings/sbc-1/09.webp",
+      "en": "Garden terrace",
+      "es": "Terraza con jardín"
+    },
+    {
+      "original": "IMG_2730.webp",
+      "path": "/assets/listings/sbc-1/10.webp",
+      "en": "Bathroom vanity",
+      "es": "Lavabo del baño"
+    },
+    {
+      "original": "IMG_2732.webp",
+      "path": "/assets/listings/sbc-1/11.webp",
+      "en": "Second bedroom",
+      "es": "Segunda recámara"
+    },
+    {
+      "original": "IMG_2733.webp",
+      "path": "/assets/listings/sbc-1/12.webp",
+      "en": "Second bedroom and closet",
+      "es": "Segunda recámara y clóset"
+    },
+    {
+      "original": "IMG_2727.webp",
+      "path": "/assets/listings/sbc-1/13.webp",
+      "en": "Bathroom and shower",
+      "es": "Baño y regadera"
+    },
+    {
+      "original": "IMG_2743.webp",
+      "path": "/assets/listings/sbc-1/14.webp",
+      "en": "Oceanfront dining and barbecue area",
+      "es": "Comedor y asador frente al mar"
+    },
+    {
+      "original": "IMG_2768.webp",
+      "path": "/assets/listings/sbc-1/15.webp",
+      "en": "Development entrance",
+      "es": "Entrada del desarrollo"
+    },
+    {
+      "original": "DJI_20261206064710_0111_D.webp",
+      "path": "/assets/listings/sbc-1/16.webp",
+      "en": "Aerial of the coastline and surf break",
+      "es": "Vista aérea de la costa y la rompiente"
+    },
+    {
+      "original": "DJI_20261206064559_0110_D.webp",
+      "path": "/assets/listings/sbc-1/17.webp",
+      "en": "Aerial of the beachfront development",
+      "es": "Vista aérea del desarrollo frente al mar"
+    },
+    {
+      "original": "DJI_20261206064456_0106_D.webp",
+      "path": "/assets/listings/sbc-1/18.webp",
+      "en": "Oceanfront development and mountains",
+      "es": "Desarrollo frente al mar y montañas"
+    }
+  ]
+}
